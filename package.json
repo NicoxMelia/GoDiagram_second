@@ -1,0 +1,12 @@
+{
+  "name": "savds-studio",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["apps/web", "apps/server"],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/server & npm run dev --workspace=apps/web",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:server": "npm run dev --workspace=apps/server",
+    "install:all": "npm install"
+  }
+}
